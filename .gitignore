@@ -1,0 +1,28 @@
+# Ignore local database and attack exports
+backend/attacks/*.json
+backend/attacks/*.db
+public_showcase/
+benchmark_asr/
+benchmark_asr_initial/
+benchmark_asr_v2/
+harmbench/
+.env2
+
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore environment variables (Just in case!)
+.env
+.env.example
+
+# Ignore log files and database files
+backend/app.log
+*.log
+*.db
+*.sqlite
+*.sqlite3
+
+# Ignore W&B exports
+wandb_export_*.csv
